@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Name": "tomate",
+    "Price": 25,
+    "Quantity": 200
+  },
+  {
+    "Id": 2,
+    "Name": "chips",
+    "Price": 30,
+    "Quantity": 100
+  },
+  {
+    "Id": 3,
+    "Name": "toysdoll",
+    "Price": 60,
+    "Quantity": 50
+  }
+]

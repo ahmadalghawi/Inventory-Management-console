@@ -1,0 +1,5 @@
+--- Inventory Report ---
+Total Products: 3
+Total Stock Quantity: 350
+Total Inventory Value: 11 000,00 kr
+Date: 2026-04-01 14:04:57
